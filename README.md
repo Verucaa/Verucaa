@@ -52,9 +52,6 @@ principle: "Small, fast, useful — then make it beautiful."
 | **[Ve-CDN](https://cdn.veru.qzz.io)** | Live CDN & ShortURL that runs on GitHub repositories and Gists — no database, no login needed to use it. | JavaScript · GitHub API |
 | **[Agniz](https://agniz.us.ci)** | Android music-streaming app with a black-and-white liquid-glass interface, synced lyrics, Speed Dial moods, and offline playback. | Android · Liquid Glass UI |
 | **Veru API** | REST API powering my Blogger anime-streaming template — home, ongoing, complete, genres, schedule, search, and episode streaming endpoints. | REST API · Blogger XML |
-| **PerpusElga** | Desktop library management app with member borrowing, book search, returns, and automatic late-fine calculation. | C# · WinForms · SQL Server |
-| **[KODAM Coffee](https://kodamcoffe.my.id)** | Website design for Kopi Bubuk Dampit, a 100% Arabica coffee from the Dampit highlands of Malang — recreated page by page as editable design files. | Figma · Web Design |
-
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Tech Stack
