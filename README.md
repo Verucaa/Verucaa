@@ -87,8 +87,8 @@ principle: "Small, fast, useful — then make it beautiful."
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Verucaa/Verucaa/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/Verucaa/Verucaa/output/github-contribution-grid-snake-dark.svg"/>
 </picture>
 
 </div>
