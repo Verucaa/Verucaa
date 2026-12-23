@@ -68,16 +68,16 @@ principle: "Small, fast, useful — then make it beautiful."
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=5EEAD4&icon_color=38BDF8&text_color=CBD5E1&ring_color=2DD4BF" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=5EEAD4&text_color=CBD5E1" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Verucaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=5EEAD4&icon_color=38BDF8&text_color=CBD5E1&ring_color=2DD4BF" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Verucaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=5EEAD4&text_color=CBD5E1" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0B0F17&ring=2DD4BF&fire=38BDF8&currStreakLabel=5EEAD4" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=Verucaa&theme=tokyonight&hide_border=true&background=0B0F17&ring=2DD4BF&fire=38BDF8&currStreakLabel=5EEAD4" alt="Contribution streak"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0b0f17&color=5eead4&line=38bdf8&point=818cf8&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Verucaa&bg_color=0b0f17&color=5eead4&line=38bdf8&point=818cf8&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
 
 </div>
 
@@ -86,7 +86,7 @@ principle: "Small, fast, useful — then make it beautiful."
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Verucaa/Verucaa/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Verucaa/Verucaa/output/github-contribution-grid-snake.svg"/>
   <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/Verucaa/Verucaa/output/github-contribution-grid-snake-dark.svg"/>
 </picture>
